@@ -9,7 +9,7 @@ A clean, real-time Kahoot-style multiplayer Bingo web app built with **React + T
 - **Server-Authoritative Validation**: Cards, shuffled 75-ball decks, and `BINGO!` claims are verified server-side against actually called numbers.
 - **Audio & Visual Polish**: Synthesized Web Audio ticks/chimes (no external audio files), `canvas-confetti` celebration overlay with verified winning card preview, and light/dark mode toggle.
 
-## Quick Start
+## Quick Start for fastest way
 
 ```bash
 npm install
